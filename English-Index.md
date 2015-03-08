@@ -8,3 +8,6 @@ Here are the frameworks/tools in Crafter. Click the name to go to the introducin
 * [locales](https://github.com/Cnly/Crafter/wiki/locales(English))
 * [notifies](https://github.com/Cnly/Crafter/wiki/notifies(English))
 * Utils(Page preparing...)
+
+Example Plugins
+* [RedPackets](https://github.com/Cnly/Redpackets)
